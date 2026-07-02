@@ -5,12 +5,16 @@ import datetime
 import urllib.parse
 from bs4 import BeautifulSoup
 
+import os
+
 url = "https://mcp.tapetide.com/mcp"
+mcp_token = os.environ.get("TAPETIDE_TOKEN", "tpt_rt_23af07f9486707cc58384d36cda0e59c36854e03ca3fac8df9f6eb30")
 headers = {
-    "Authorization": "Bearer tpt_rt_23af07f9486707cc58384d36cda0e59c36854e03ca3fac8df9f6eb30",
+    "Authorization": f"Bearer {mcp_token}",
     "Content-Type": "application/json",
     "Accept": "application/json, text/event-stream"
 }
+
 
 def call_mcp_tool(name, arguments={}):
     payload = {
