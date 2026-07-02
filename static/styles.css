@@ -1,0 +1,821 @@
+/* -------------------------------------------------------------
+ * Premium Citibank/UBS Institutional Research Style Sheets
+ * ------------------------------------------------------------- */
+
+:root {
+    --bg-base: #FAF9F6; /* Warm off-white paper */
+    --bg-surface: #FFFFFF;
+    --text-primary: #0F172A; /* Slate 900 */
+    --text-secondary: #475569; /* Slate 600 */
+    --border-color: #E2E8F0; /* Slate 200 */
+    --accent-color: #0F2A4A; /* Citibank Deep Navy */
+    --accent-burgundy: #7C1D2A; /* UBS Burgundy */
+    --positive: #1B5E20; /* Dark Green */
+    --positive-bg: #E8F5E9;
+    --negative: #B71C1C; /* Dark Red */
+    --negative-bg: #FFEBEE;
+    --font-ui: 'Plus Jakarta Sans', sans-serif;
+    --font-editorial: 'Playfair Display', serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-ui);
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* App Shell Layout */
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Collapsible Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: var(--accent-color);
+    color: #FFFFFF;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    z-index: 10;
+}
+
+.sidebar.collapsed {
+    width: 60px;
+}
+
+.sidebar-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar.collapsed .brand h2 {
+    display: none;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-logo {
+    width: 12px;
+    height: 12px;
+    background-color: var(--accent-burgundy);
+    border-radius: 50%;
+}
+
+.brand h2 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.sidebar-content {
+    flex-grow: 1;
+    padding: 20px 10px;
+}
+
+.sidebar.collapsed .sidebar-content {
+    padding: 20px 5px;
+}
+
+.nav-section h3 {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.sidebar.collapsed .nav-section h3 {
+    display: none;
+}
+
+.archive-list {
+    list-style: none;
+}
+
+.archive-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s;
+    margin-bottom: 4px;
+}
+
+.archive-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.archive-item.active {
+    background-color: var(--accent-burgundy);
+    color: #FFFFFF;
+}
+
+.archive-meta {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.archive-item.active .archive-meta {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.sidebar.collapsed .archive-item {
+    justify-content: center;
+}
+
+.sidebar.collapsed .archive-meta {
+    display: none;
+}
+
+.delete-archive-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    font-size: 10px;
+    margin-left: 10px;
+}
+
+.delete-archive-btn:hover {
+    color: #FF5252;
+}
+
+.sidebar.collapsed .delete-archive-btn {
+    display: none;
+}
+
+/* Main Workspace */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* Global Top Header Block */
+.global-header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid var(--border-color);
+    padding: 24px 30px 0 30px;
+    flex-shrink: 0;
+}
+
+.header-main-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.title-left {
+    flex-grow: 1;
+}
+
+.report-h1 {
+    font-family: var(--font-editorial);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--accent-color);
+    margin-bottom: 6px;
+}
+
+.report-subtitle {
+    font-size: 15px;
+    color: var(--text-secondary);
+    font-family: var(--font-ui);
+    max-width: 800px;
+}
+
+.title-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    flex-shrink: 0;
+    width: 320px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #F1F5F9;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 8px 12px;
+    width: 100%;
+}
+
+.search-icon {
+    font-size: 12px;
+    margin-right: 8px;
+    color: var(--text-secondary);
+}
+
+.search-box input {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 13px;
+}
+
+/* Top Navigation Bar */
+.top-nav-bar {
+    border-top: 1px solid var(--border-color);
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.portal-branding {
+    font-family: var(--font-ui);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--accent-color);
+    text-transform: uppercase;
+}
+
+.nav-tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.tab-btn {
+    background: none;
+    border: 1px solid transparent;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    color: var(--text-secondary);
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+}
+
+.tab-btn:hover {
+    background-color: #F1F5F9;
+    color: var(--text-primary);
+}
+
+.tab-btn.active {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    background-color: #F8FAFC;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    letter-spacing: 0.5px;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--accent-burgundy);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #5E141E;
+}
+
+/* Report Viewer Container */
+.report-container-wrapper {
+    flex-grow: 1;
+    padding: 0 20px;
+    overflow-y: auto;
+}
+
+.report-container-wrapper.hidden {
+    display: none;
+}
+
+.report-viewer {
+    max-width: 1200px;
+    width: 100%;
+    margin: 30px auto;
+    background-color: var(--bg-surface);
+    padding: 50px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Citibank / UBS styled Meta Header */
+.report-meta-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.meta-left {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 8px 24px;
+}
+
+.meta-row {
+    display: flex;
+    align-items: center;
+}
+
+.meta-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-secondary);
+    width: 140px;
+}
+
+.meta-value {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.citibank-logo {
+    font-family: var(--font-editorial);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent-burgundy);
+    text-align: right;
+    letter-spacing: -1px;
+}
+
+.classification {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: var(--accent-color);
+    padding: 3px 8px;
+    text-align: center;
+    border-radius: 2px;
+    margin-top: 5px;
+}
+
+/* Sections */
+.report-section {
+    margin-bottom: 45px;
+}
+
+.section-title {
+    font-family: var(--font-ui);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--text-primary);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+}
+
+/* Summary Dashboard */
+.summary-dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dash-card {
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.dash-num {
+    font-family: var(--font-mono);
+    font-size: 36px;
+    font-weight: 700;
+    display: block;
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.dash-lbl {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+}
+
+/* Decision Matrix Table */
+.table-container {
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+.research-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+.research-table th {
+    background-color: #F8FAFC;
+    font-family: var(--font-ui);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-secondary);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.research-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.research-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.research-table tr.highlighted {
+    background-color: #FEF08A; /* Soft yellow highlight for search matching */
+}
+
+/* Deep-dive Stock Card */
+.stock-card {
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+.stock-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px dashed var(--border-color);
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.stock-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.stock-title h4 {
+    font-family: var(--font-editorial);
+    font-size: 20px;
+    color: var(--accent-color);
+}
+
+.stock-symbol {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-secondary);
+    background-color: #F1F5F9;
+    padding: 2px 6px;
+    border-radius: 2px;
+}
+
+.stock-cmp {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.catalyst-alert-box {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.positive-bg {
+    background-color: var(--positive-bg);
+    color: var(--positive);
+}
+
+.negative-bg {
+    background-color: var(--negative-bg);
+    color: var(--negative);
+}
+
+/* Financial & Metric Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.details-left h5, .details-right h5 {
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 4px;
+}
+
+.metrics-row-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.metric-box {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.metric-val {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    font-weight: 600;
+    display: block;
+}
+
+.metric-lbl {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.impact-list {
+    margin-bottom: 20px;
+}
+
+.impact-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.impact-label {
+    color: var(--text-secondary);
+}
+
+.impact-value {
+    font-weight: 600;
+}
+
+/* Score Block */
+.quality-score-chart {
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 4px;
+    background-color: #FAF9F6;
+    margin-bottom: 24px;
+}
+
+.score-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.score-label {
+    font-weight: 700;
+}
+
+.score-value {
+    font-family: var(--font-mono);
+    font-weight: 700;
+}
+
+.score-bar-bg {
+    height: 8px;
+    background-color: #E2E8F0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.score-bar-fill {
+    height: 100%;
+    background-color: var(--accent-burgundy);
+}
+
+/* Cleaner, Spacious Section D Layout */
+.reaction-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px 0;
+}
+
+.reaction-block {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.reaction-label {
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--accent-color);
+}
+
+.reaction-desc {
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.5;
+}
+
+.reaction-desc.italic {
+    font-style: italic;
+    color: var(--text-secondary);
+}
+
+/* SEBI Disclaimer */
+.sebi-disclaimer {
+    font-size: 11px;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Overlay Scanner styling */
+.overlay-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.85);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay-loader.hidden {
+    display: none !important;
+}
+
+.loader-content {
+    width: 600px;
+    background-color: #0F172A;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-header {
+    background-color: #1E293B;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.red { background-color: #EF4444; }
+.dot.yellow { background-color: #F59E0B; }
+.dot.green { background-color: #10B981; }
+
+.terminal-title {
+    color: #94A3B8;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+.terminal-body {
+    padding: 20px;
+    font-family: var(--font-mono);
+    color: #38BDF8;
+    font-size: 13px;
+    min-height: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    line-height: 1.5;
+}
+
+.log-line {
+    margin-bottom: 8px;
+}
+
+/* Ticker color utility tags */
+.badge {
+    padding: 3px 6px;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 2px;
+}
+
+.badge-positive {
+    background-color: var(--positive-bg);
+    color: var(--positive);
+}
+
+.badge-negative {
+    background-color: var(--negative-bg);
+    color: var(--negative);
+}
+
+.badge-wait {
+    background-color: #FEF3C7;
+    color: #D97706;
+}
+
+/* Responsive Breakpoints */
+@media(max-width: 992px) {
+    .header-main-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .title-right {
+        width: 100%;
+        align-items: stretch;
+    }
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+    .sidebar {
+        position: fixed;
+        left: -280px;
+        height: 100vh;
+    }
+    .sidebar.open {
+        left: 0;
+    }
+    .summary-dashboard {
+        grid-template-columns: 1fr;
+    }
+    .report-viewer {
+        padding: 20px;
+    }
+}

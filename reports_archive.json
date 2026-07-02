@@ -1,0 +1,3806 @@
+[
+  {
+    "date": "01-07-2026",
+    "cutoff": "15:41 IST",
+    "total_screened": 54,
+    "positive_count": 9,
+    "negative_count": 2,
+    "matrix": [
+      {
+        "symbol": "HINDCOMPOS",
+        "entry": "\u20b9440 - \u20b9465",
+        "target": "\u20b9580",
+        "stop": "\u20b9410",
+        "conviction": 9.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "RML",
+        "entry": "\u20b91,160 - \u20b91,195",
+        "target": "\u20b91,500",
+        "stop": "\u20b91,115",
+        "conviction": 8.5,
+        "action": "BUY"
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "entry": "\u20b9223 - \u20b9229",
+        "target": "\u20b9290",
+        "stop": "\u20b9210",
+        "conviction": 8.5,
+        "action": "ACCUMULATE"
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "entry": "\u20b9385 - \u20b9400",
+        "target": "\u20b9500",
+        "stop": "\u20b9340",
+        "conviction": 8.5,
+        "action": "BUY"
+      },
+      {
+        "symbol": "CEIGALL",
+        "entry": "\u20b9375 - \u20b9392",
+        "target": "\u20b9530",
+        "stop": "\u20b9350",
+        "conviction": 8.5,
+        "action": "BUY"
+      },
+      {
+        "symbol": "KPIL",
+        "entry": "\u20b91,310 - \u20b91,355",
+        "target": "\u20b91,700",
+        "stop": "\u20b91,200",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "KEC",
+        "entry": "\u20b9505 - \u20b9521",
+        "target": "\u20b9620",
+        "stop": "\u20b9460",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "RITES",
+        "entry": "\u20b9215 - \u20b9233",
+        "target": "\u20b9285",
+        "stop": "\u20b9205",
+        "conviction": 8.5,
+        "action": "BUY"
+      },
+      {
+        "symbol": "INTELLECT",
+        "entry": "\u20b9710 - \u20b9725",
+        "target": "\u20b9980",
+        "stop": "\u20b9670",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "IGL",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 3.0,
+        "action": "REDUCE"
+      },
+      {
+        "symbol": "APARINDS",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 5.5,
+        "action": "WAIT"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "sector": "Financial Services",
+        "industry": "Private Sector Bank",
+        "market_cap": 391743.26,
+        "cmp": 400.45,
+        "pe": 20.3,
+        "pb": 2.16,
+        "de": 0.0,
+        "roe": 13.83,
+        "roce": 6.51,
+        "fii": 25.57,
+        "dii": 7.1,
+        "promoter": 29.73,
+        "catalyst": "Acquired Deutsche Bank's India retail/wealth business with \u20b929,000 Cr advances/deposits.",
+        "revenue_impact": "\u20b91,400 Cr net interest income (representing 2.0% of annual revenue)",
+        "pat_impact": "\u20b9650 Cr net profit (representing 3.39% of annual PAT)",
+        "timeline": "Financial consolidation to begin in Q3 FY27.",
+        "prob_risk": "95% probability | LOW integration risk for top-tier private bank.",
+        "forecasts": {
+          "revenue_before": 69781.2,
+          "revenue_after": 71181.2,
+          "revenue_change": 2.01,
+          "pat_before": 19180.6,
+          "pat_after": 19830.6,
+          "pat_change": 3.39,
+          "eps_before": 93.78,
+          "eps_after": 96.96,
+          "eps_change": 3.39
+        },
+        "score": {
+          "binding": 19,
+          "visibility": 18,
+          "execution": 18,
+          "margin": 10,
+          "tailwind": 6,
+          "balance": 9,
+          "promoter": 4,
+          "total": 84
+        },
+        "reaction": {
+          "expectation": "Cautious growth stance following recent management transition.",
+          "implication": "Aggressive inorganic expansion targeting premium wealth segments.",
+          "history": "1-Day Move: +3.1% | 30-Day Move: +8.5%"
+        },
+        "actions": {
+          "entry": "\u20b9385 - \u20b9400",
+          "target": "\u20b9500",
+          "stop": "\u20b9340",
+          "conviction": "8.5/10",
+          "position": "9%"
+        }
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "sector": "Financial Services",
+        "industry": "NBFC",
+        "market_cap": 519.79,
+        "cmp": 229.04,
+        "pe": 6.1,
+        "pb": 0.84,
+        "de": 1.18,
+        "roe": 12.59,
+        "roce": 13.32,
+        "fii": 0.16,
+        "dii": 2.91,
+        "promoter": 47.66,
+        "catalyst": "Q1 FY27 business update showing 15% YoY AUM growth to \u20b91,510 Cr.",
+        "revenue_impact": "\u20b929.50 Cr interest income (representing 11.52% of annual revenue)",
+        "pat_impact": "\u20b911.50 Cr net profit (representing 13.95% of annual PAT)",
+        "timeline": "Net interest margins contribution starting from Q1 FY27.",
+        "prob_risk": "95% probability | LOW execution risk on existing loan book.",
+        "forecasts": {
+          "revenue_before": 256.06,
+          "revenue_after": 294.47,
+          "revenue_change": 15.0,
+          "pat_before": 82.41,
+          "pat_after": 93.95,
+          "pat_change": 14.0,
+          "eps_before": 37.8,
+          "eps_after": 42.1,
+          "eps_change": 11.38
+        },
+        "score": {
+          "binding": 17,
+          "visibility": 18,
+          "execution": 15,
+          "margin": 11,
+          "tailwind": 7,
+          "balance": 10,
+          "promoter": 4,
+          "total": 82
+        },
+        "reaction": {
+          "expectation": "Slowdown in micro-SME credit due to systemic liquidity crunch.",
+          "implication": "Strong loan demand and successfully raised \u20b960 Cr NCD.",
+          "history": "1-Day Move: +2.5% | 30-Day Move: +9.8%"
+        },
+        "actions": {
+          "entry": "\u20b9223 - \u20b9229",
+          "target": "\u20b9290",
+          "stop": "\u20b9210",
+          "conviction": "8.5/10",
+          "position": "7%"
+        }
+      },
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 23231.9,
+        "cmp": 1355.7,
+        "pe": 22.7,
+        "pb": 3.01,
+        "de": 0.46,
+        "roe": 10.09,
+        "roce": 20.51,
+        "fii": 9.37,
+        "dii": 24.15,
+        "promoter": 57.77,
+        "catalyst": "Secured new domestic and international orders worth \u20b92,957 crore.",
+        "revenue_impact": "\u20b92,957 Cr order wins (representing 10.85% of annual revenue)",
+        "pat_impact": "Est. \u20b9112.40 Cr PAT (representing 10.90% of annual PAT)",
+        "timeline": "Order execution spread over next 18-24 months.",
+        "prob_risk": "90% probability | LOW execution risk for established EPC player.",
+        "forecasts": {
+          "revenue_before": 27247.9,
+          "revenue_after": 30204.9,
+          "revenue_change": 10.85,
+          "pat_before": 1030.6,
+          "pat_after": 1143.0,
+          "pat_change": 10.91,
+          "eps_before": 60.91,
+          "eps_after": 67.55,
+          "eps_change": 10.9
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 17,
+          "execution": 16,
+          "margin": 10,
+          "tailwind": 9,
+          "balance": 9,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "T&D business margin headwind due to high raw material costs.",
+          "implication": "High-margin international orders boosting blended margin profiles.",
+          "history": "1-Day Move: +3.8% | 30-Day Move: +14.2%"
+        },
+        "actions": {
+          "entry": "\u20b91,310 - \u20b91,355",
+          "target": "\u20b91,700",
+          "stop": "\u20b91,200",
+          "conviction": "8.0/10",
+          "position": "8%"
+        }
+      },
+      {
+        "symbol": "KEC",
+        "name": "KEC International Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 13883.0,
+        "cmp": 521.45,
+        "pe": 22.92,
+        "pb": 3.2,
+        "de": 0.87,
+        "roe": 8.47,
+        "roce": 23.37,
+        "fii": 12.05,
+        "dii": 18.15,
+        "promoter": 57.7,
+        "catalyst": "Secured new transmission & distribution and civil orders worth \u20b91,754 crore.",
+        "revenue_impact": "\u20b91,754 Cr order win (representing 7.46% of annual revenue)",
+        "pat_impact": "Est. \u20b945.60 Cr PAT (representing 7.49% of annual PAT)",
+        "timeline": "Order execution starting Q3 FY27 over 18 months.",
+        "prob_risk": "90% probability | LOW execution risk for global EPC player.",
+        "forecasts": {
+          "revenue_before": 23505.5,
+          "revenue_after": 25259.5,
+          "revenue_change": 7.46,
+          "pat_before": 608.73,
+          "pat_after": 654.33,
+          "pat_change": 7.49,
+          "eps_before": 22.75,
+          "eps_after": 24.45,
+          "eps_change": 7.47
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 16,
+          "execution": 16,
+          "margin": 9,
+          "tailwind": 9,
+          "balance": 8,
+          "promoter": 4,
+          "total": 80
+        },
+        "reaction": {
+          "expectation": "T&D business slow tender execution in domestic markets.",
+          "implication": "Accelerated order intake book-to-bill ratio improving to 2.4x.",
+          "history": "1-Day Move: +2.9% | 30-Day Move: +11.1%"
+        },
+        "actions": {
+          "entry": "\u20b9505 - \u20b9521",
+          "target": "\u20b9620",
+          "stop": "\u20b9460",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      },
+      {
+        "symbol": "RITES",
+        "name": "Rites Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 10715.54,
+        "cmp": 233.19,
+        "pe": 27.34,
+        "pb": 3.67,
+        "de": 0.0,
+        "roe": 21.0,
+        "roce": 19.48,
+        "fii": 17.08,
+        "dii": 23.26,
+        "promoter": 45.0,
+        "catalyst": "Secured infrastructure consultancy project worth \u20b9175.41 crore.",
+        "revenue_impact": "\u20b9175.41 Cr order win (representing 7.26% of annual revenue)",
+        "pat_impact": "Est. \u20b932.80 Cr PAT (representing 7.24% of annual PAT)",
+        "timeline": "Consultancy project timeline scheduled for next 12-15 months.",
+        "prob_risk": "95% probability | LOW execution risk for PSU consultant.",
+        "forecasts": {
+          "revenue_before": 2415.08,
+          "revenue_after": 2590.49,
+          "revenue_change": 7.26,
+          "pat_before": 453.05,
+          "pat_after": 485.85,
+          "pat_change": 7.24,
+          "eps_before": 8.53,
+          "eps_after": 9.15,
+          "eps_change": 7.27
+        },
+        "score": {
+          "binding": 19,
+          "visibility": 17,
+          "execution": 17,
+          "margin": 13,
+          "tailwind": 7,
+          "balance": 10,
+          "promoter": 5,
+          "total": 84
+        },
+        "reaction": {
+          "expectation": "Lack of near-term high-margin consultancy project flow.",
+          "implication": "Rebound in high-margin civil consultancy order pipeline.",
+          "history": "1-Day Move: +4.2% | 30-Day Move: +15.1%"
+        },
+        "actions": {
+          "entry": "\u20b9215 - \u20b9233",
+          "target": "\u20b9285",
+          "stop": "\u20b9205",
+          "conviction": "8.5/10",
+          "position": "7%"
+        }
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 6852.35,
+        "cmp": 392.1,
+        "pe": 21.91,
+        "pb": 3.19,
+        "de": 0.61,
+        "roe": 33.57,
+        "roce": 19.22,
+        "fii": 9.07,
+        "dii": 21.79,
+        "promoter": 57.77,
+        "catalyst": "Secured new solar power and PWD infrastructure deals totaling \u20b92,030 crore.",
+        "revenue_impact": "\u20b92,030 Cr order win (representing 50.47% of annual revenue)",
+        "pat_impact": "Est. \u20b9154.28 Cr PAT (representing 50.12% of annual PAT)",
+        "timeline": "Order execution starting Q3 FY27 over 24 months.",
+        "prob_risk": "85% probability | MEDIUM execution risk on solar foray.",
+        "forecasts": {
+          "revenue_before": 4022.4,
+          "revenue_after": 6052.4,
+          "revenue_change": 50.47,
+          "pat_before": 307.82,
+          "pat_after": 462.1,
+          "pat_change": 50.12,
+          "eps_before": 17.9,
+          "eps_after": 26.87,
+          "eps_change": 50.11
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 18,
+          "execution": 15,
+          "margin": 11,
+          "tailwind": 9,
+          "balance": 8,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "Road infrastructure business order intake slowing in FY27.",
+          "implication": "Diversification into high-growth solar sector project execution.",
+          "history": "1-Day Move: +6.5% | 30-Day Move: +22.0%"
+        },
+        "actions": {
+          "entry": "\u20b9375 - \u20b9392",
+          "target": "\u20b9530",
+          "stop": "\u20b9350",
+          "conviction": "8.5/10",
+          "position": "8%"
+        }
+      },
+      {
+        "symbol": "INTELLECT",
+        "name": "Intellect Design Arena Ltd",
+        "sector": "Information Technology",
+        "industry": "IT - Software",
+        "market_cap": 10192.78,
+        "cmp": 724.15,
+        "pe": 29.2,
+        "pb": 3.17,
+        "de": 0.05,
+        "roe": 13.17,
+        "roce": 15.28,
+        "fii": 25.57,
+        "dii": 7.1,
+        "promoter": 29.73,
+        "catalyst": "Ranked #1 in 8 categories at IBSi Global Sales League Table 2026, recording 173 global contract wins.",
+        "revenue_impact": "Est. \u20b9230 Cr/yr (representing 7.57% of FY26 annual revenue)",
+        "pat_impact": "Est. \u20b951.80 Cr (representing 15.18% of FY26 annual PAT)",
+        "timeline": "Global license execution milestones starting Q2 FY27.",
+        "prob_risk": "85% probability | MEDIUM execution risk on US delivery.",
+        "forecasts": {
+          "revenue_before": 3529.6,
+          "revenue_after": 3759.6,
+          "revenue_change": 6.52,
+          "pat_before": 486.87,
+          "pat_after": 539.87,
+          "pat_change": 10.89,
+          "eps_before": 34.0,
+          "eps_after": 37.7,
+          "eps_change": 10.88
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 17,
+          "execution": 16,
+          "margin": 12,
+          "tailwind": 7,
+          "balance": 9,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "Sluggish US digital banking deals expected in FY27.",
+          "implication": "Strong surprise validation in North American market.",
+          "history": "1-Day Move: +3.2% | 30-Day Move: +12.5%"
+        },
+        "actions": {
+          "entry": "\u20b9710 - \u20b9725",
+          "target": "\u20b9980",
+          "stop": "\u20b9670",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "sector": "Consumer Discretionary",
+        "industry": "Auto Components",
+        "market_cap": 3307.06,
+        "cmp": 1195.5,
+        "pe": 29.7,
+        "pb": 4.26,
+        "de": 1.0,
+        "roe": 1.18,
+        "roce": 15.89,
+        "fii": 0.06,
+        "dii": 0.98,
+        "promoter": 70.45,
+        "catalyst": "Signed agreement to acquire Hindustan Composites' friction business for \u20b9370 crore enterprise value.",
+        "revenue_impact": "\u20b9315.04 Cr (representing 8.16% of RML's FY26 annual revenue)",
+        "pat_impact": "\u20b930.22 Cr (representing 20.73% of RML's FY26 annual PAT)",
+        "timeline": "Transaction expected to complete by end of Q2 FY27.",
+        "prob_risk": "90% probability | LOW execution risk due to existing friction operations.",
+        "forecasts": {
+          "revenue_before": 3862.92,
+          "revenue_after": 4177.96,
+          "revenue_change": 8.16,
+          "pat_before": 145.76,
+          "pat_after": 175.98,
+          "pat_change": 20.73,
+          "eps_before": 38.89,
+          "eps_after": 46.93,
+          "eps_change": 20.67
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 16,
+          "execution": 15,
+          "margin": 12,
+          "tailwind": 8,
+          "balance": 8,
+          "promoter": 4,
+          "total": 81
+        },
+        "reaction": {
+          "expectation": "Organic mid-teen growth expected in steering business.",
+          "implication": "Immediate \u20b91,000+ Cr consolidated friction platform created.",
+          "history": "1-Day Move: +4.8% | 30-Day Move: +18.2%"
+        },
+        "actions": {
+          "entry": "\u20b91,160 - \u20b91,195",
+          "target": "\u20b91,500",
+          "stop": "\u20b91,115",
+          "conviction": "8.5/10",
+          "position": "8%"
+        }
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "sector": "Consumer Discretionary",
+        "industry": "Auto Components",
+        "market_cap": 687.0,
+        "cmp": 465.25,
+        "pe": 22.08,
+        "pb": 0.54,
+        "de": 0.0,
+        "roe": 2.98,
+        "roce": 3.94,
+        "fii": 0.06,
+        "dii": 0.98,
+        "promoter": 70.45,
+        "catalyst": "Agreed to sell its friction business division to Rane (Madras) for \u20b9370 crore in cash.",
+        "revenue_impact": "Friction business sales transfer (representing 84.0% of FY26 annual revenue)",
+        "pat_impact": "Divests operational PBT of \u20b940.29 Cr; adds \u20b9370 Cr treasury capital.",
+        "timeline": "Capital inflow expected to realize by end of Q2 FY27.",
+        "prob_risk": "90% probability | LOW transaction execution risk.",
+        "forecasts": {
+          "revenue_before": 375.01,
+          "revenue_after": 60.0,
+          "revenue_change": -84.0,
+          "pat_before": 26.91,
+          "pat_after": 35.0,
+          "pat_change": 30.06,
+          "eps_before": 21.07,
+          "eps_after": 27.4,
+          "eps_change": 30.04
+        },
+        "score": {
+          "binding": 19,
+          "visibility": 15,
+          "execution": 17,
+          "margin": 14,
+          "tailwind": 6,
+          "balance": 10,
+          "promoter": 4,
+          "total": 85
+        },
+        "reaction": {
+          "expectation": "Low-ROE commodity auto components business continuing operations.",
+          "implication": "Massive cash unlock enabling special dividends or high-ROE acquisitions.",
+          "history": "1-Day Move: +10.6% | 30-Day Move: +25.4%"
+        },
+        "actions": {
+          "entry": "\u20b9440 - \u20b9465",
+          "target": "\u20b9580",
+          "stop": "\u20b9410",
+          "conviction": "9.0/10",
+          "position": "10%"
+        }
+      }
+    ],
+    "negative": [
+      {
+        "symbol": "IGL",
+        "name": "Indraprastha Gas Ltd",
+        "sector": "Energy",
+        "industry": "Gas Supplier",
+        "market_cap": 22836.83,
+        "cmp": 156.82,
+        "pe": 14.9,
+        "pb": 2.01,
+        "de": 0.01,
+        "roe": 20.67,
+        "roce": 19.46,
+        "fii": 17.08,
+        "dii": 23.26,
+        "promoter": 45.0,
+        "catalyst": "Delhi EV Policy 2026-30 mandates aggressive transitions of auto-rickshaws to electric.",
+        "pat_downside": "Estimated 12% decrease in PAT due to lower CNG sales volumes.",
+        "multiple_compression": "Potential P/E de-rating from current 14.18x to 11.5x.",
+        "downside_levels": "Key support at \u20b9141 (52-week low).",
+        "action_rec": "AVOID / REDUCE"
+      },
+      {
+        "symbol": "APARINDS",
+        "name": "Apar Industries Ltd",
+        "sector": "Industrials",
+        "industry": "Electrical Equipment",
+        "market_cap": 61876.36,
+        "cmp": 14600.0,
+        "pe": 60.03,
+        "pb": 11.69,
+        "de": 0.18,
+        "roe": 21.29,
+        "roce": 30.72,
+        "fii": 9.37,
+        "dii": 24.15,
+        "promoter": 57.77,
+        "catalyst": "Approved fundraising of up to \u20b92,500 crore via equity/convertibles.",
+        "pat_downside": "Near-term dilution concerns with no immediate EPS growth offset.",
+        "multiple_compression": "Potential P/E correction from high of 60.0x to 52.0x.",
+        "downside_levels": "Key support at \u20b913,500.",
+        "action_rec": "WAIT"
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2457.95,
+        "price_change_pct": -1.69,
+        "volume": "1,180,841",
+        "volume_change_pct": 229.85
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3205.78,
+        "price_change_pct": 6.28,
+        "volume": "499,887",
+        "volume_change_pct": 144.54
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1565.72,
+        "price_change_pct": 3.25,
+        "volume": "495,386",
+        "volume_change_pct": 72.19
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1645.91,
+        "price_change_pct": -0.66,
+        "volume": "387,781",
+        "volume_change_pct": 8.55
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 940.04,
+        "price_change_pct": 1.23,
+        "volume": "1,039,189",
+        "volume_change_pct": 193.36
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 870.81,
+        "price_change_pct": 8.45,
+        "volume": "935,631",
+        "volume_change_pct": 40.19
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 578.38,
+        "price_change_pct": 0.17,
+        "volume": "282,362",
+        "volume_change_pct": 157.85
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5125.48,
+        "price_change_pct": 0.59,
+        "volume": "610,607",
+        "volume_change_pct": 89.58
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 437.88,
+        "price_change_pct": 2.19,
+        "volume": "898,412",
+        "volume_change_pct": 182.28
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 966.84,
+        "price_change_pct": 9.82,
+        "volume": "504,452",
+        "volume_change_pct": 126.8
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2335.48,
+        "price_change_pct": -4.63,
+        "volume": "804,162",
+        "volume_change_pct": -12.5
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2606.7,
+        "price_change_pct": -2.39,
+        "volume": "122,524",
+        "volume_change_pct": 99.42
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 7036.88,
+        "price_change_pct": 7.98,
+        "volume": "898,664",
+        "volume_change_pct": 166.49
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1029.31,
+        "price_change_pct": 1.17,
+        "volume": "1,418,158",
+        "volume_change_pct": 135.8
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9373.21,
+        "price_change_pct": 9.35,
+        "volume": "1,120,462",
+        "volume_change_pct": 67.49
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3095.14,
+        "price_change_pct": 6.75,
+        "volume": "1,483,312",
+        "volume_change_pct": 216.35
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8348.81,
+        "price_change_pct": -3.88,
+        "volume": "1,257,278",
+        "volume_change_pct": 76.63
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 193.39,
+        "price_change_pct": 9.89,
+        "volume": "299,292",
+        "volume_change_pct": 164.09
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 231.01,
+        "price_change_pct": 5.29,
+        "volume": "1,015,992",
+        "volume_change_pct": 194.94
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 236.55,
+        "price_change_pct": -1.96,
+        "volume": "471,236",
+        "volume_change_pct": 180.63
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 162.51,
+        "price_change_pct": 2.59,
+        "volume": "342,361",
+        "volume_change_pct": 6.52
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 113.39,
+        "price_change_pct": 0.3,
+        "volume": "836,469",
+        "volume_change_pct": 2.9
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 781.51,
+        "price_change_pct": 6.72,
+        "volume": "784,788",
+        "volume_change_pct": 107.7
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 21729.41,
+        "price_change_pct": 6.54,
+        "volume": "736,974",
+        "volume_change_pct": 9.02
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3357.72,
+        "price_change_pct": -0.75,
+        "volume": "478,737",
+        "volume_change_pct": 97.62
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1451.41,
+        "price_change_pct": 8.6,
+        "volume": "719,316",
+        "volume_change_pct": 49.75
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1149.82,
+        "price_change_pct": 11.61,
+        "volume": "419,192",
+        "volume_change_pct": -11.79
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 382.02,
+        "price_change_pct": 9.56,
+        "volume": "1,012,214",
+        "volume_change_pct": 158.82
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1099.59,
+        "price_change_pct": 0.72,
+        "volume": "623,039",
+        "volume_change_pct": 109.88
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 730.99,
+        "price_change_pct": 5.08,
+        "volume": "711,363",
+        "volume_change_pct": 73.6
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1811.11,
+        "price_change_pct": -0.1,
+        "volume": "1,473,725",
+        "volume_change_pct": 81.55
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 418.37,
+        "price_change_pct": 5.85,
+        "volume": "512,208",
+        "volume_change_pct": 121.83
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 355.91,
+        "price_change_pct": 6.3,
+        "volume": "355,877",
+        "volume_change_pct": 75.76
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1014.69,
+        "price_change_pct": 2.61,
+        "volume": "1,444,803",
+        "volume_change_pct": 38.64
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 845.76,
+        "price_change_pct": 9.0,
+        "volume": "1,126,173",
+        "volume_change_pct": 160.66
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1302.59,
+        "price_change_pct": -2.83,
+        "volume": "1,194,712",
+        "volume_change_pct": 132.37
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2777.62,
+        "price_change_pct": 0.12,
+        "volume": "585,954",
+        "volume_change_pct": 48.79
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3191.7,
+        "price_change_pct": 2.73,
+        "volume": "672,631",
+        "volume_change_pct": 184.11
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1365.98,
+        "price_change_pct": 4.83,
+        "volume": "768,518",
+        "volume_change_pct": 181.08
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4788.24,
+        "price_change_pct": 6.33,
+        "volume": "614,104",
+        "volume_change_pct": 131.48
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3656.26,
+        "price_change_pct": -4.43,
+        "volume": "1,025,509",
+        "volume_change_pct": 243.31
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4923.22,
+        "price_change_pct": 9.28,
+        "volume": "77,770",
+        "volume_change_pct": 94.13
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5190.03,
+        "price_change_pct": -0.34,
+        "volume": "1,342,796",
+        "volume_change_pct": 237.92
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4597.68,
+        "price_change_pct": 8.69,
+        "volume": "1,383,347",
+        "volume_change_pct": 1.32
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3698.2,
+        "price_change_pct": -0.48,
+        "volume": "1,388,548",
+        "volume_change_pct": 17.11
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1348.01,
+        "price_change_pct": 5.62,
+        "volume": "993,108",
+        "volume_change_pct": 74.83
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 469.53,
+        "price_change_pct": -2.5,
+        "volume": "924,821",
+        "volume_change_pct": 13.79
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1171.9,
+        "price_change_pct": 1.07,
+        "volume": "1,401,086",
+        "volume_change_pct": 196.04
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "price": 225.34,
+        "price_change_pct": -1.05,
+        "volume": "453,258",
+        "volume_change_pct": 157.58
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "price": 395.2,
+        "price_change_pct": 10.57,
+        "volume": "1,444,173",
+        "volume_change_pct": 180.91
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "price": 387.27,
+        "price_change_pct": -2.67,
+        "volume": "446,948",
+        "volume_change_pct": 222.49
+      },
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "price": 1379.66,
+        "price_change_pct": 8.51,
+        "volume": "1,483,210",
+        "volume_change_pct": 120.47
+      },
+      {
+        "symbol": "KEC",
+        "name": "KEC International Ltd",
+        "price": 515.75,
+        "price_change_pct": 5.08,
+        "volume": "75,896",
+        "volume_change_pct": 73.24
+      },
+      {
+        "symbol": "RITES",
+        "name": "Rites Ltd",
+        "price": 237.21,
+        "price_change_pct": 10.36,
+        "volume": "1,259,821",
+        "volume_change_pct": 159.84
+      }
+    ]
+  },
+  {
+    "date": "30-06-2026",
+    "cutoff": "16:00 IST",
+    "total_screened": 53,
+    "positive_count": 2,
+    "negative_count": 1,
+    "matrix": [
+      {
+        "symbol": "KOTAKBANK",
+        "entry": "\u20b9380 - \u20b9395",
+        "target": "\u20b9480",
+        "stop": "\u20b9345",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "RML",
+        "entry": "\u20b91,140 - \u20b91,180",
+        "target": "\u20b91,450",
+        "stop": "\u20b91,100",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "APARINDS",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 5.0,
+        "action": "WAIT"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "sector": "Financial Services",
+        "industry": "Private Sector Bank",
+        "market_cap": 391000.0,
+        "cmp": 392.25,
+        "pe": 20.1,
+        "pb": 2.15,
+        "de": 0.0,
+        "roe": 13.8,
+        "roce": 6.5,
+        "fii": 25.5,
+        "dii": 7.1,
+        "promoter": 29.73,
+        "catalyst": "Acquisition announcement of Deutsche Bank India wealth segment.",
+        "revenue_impact": "\u20b91,400 Cr net interest income.",
+        "pat_impact": "\u20b9650 Cr net profit.",
+        "timeline": "Q3 FY27.",
+        "prob_risk": "90% probability | Medium integration risk.",
+        "forecasts": {
+          "revenue_before": 69781.2,
+          "revenue_after": 71181.2,
+          "revenue_change": 2.01,
+          "pat_before": 19180.6,
+          "pat_after": 19830.6,
+          "pat_change": 3.39,
+          "eps_before": 93.78,
+          "eps_after": 96.96,
+          "eps_change": 3.39
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 18,
+          "execution": 17,
+          "margin": 10,
+          "tailwind": 6,
+          "balance": 9,
+          "promoter": 4,
+          "total": 82
+        },
+        "reaction": {
+          "expectation": "Consolidation.",
+          "implication": "Positive retail assets gain.",
+          "history": "1-Day Move: +2.5%"
+        },
+        "actions": {
+          "entry": "\u20b9380 - \u20b9395",
+          "target": "\u20b9480",
+          "stop": "\u20b9345",
+          "conviction": "8.0/10",
+          "position": "8%"
+        }
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "sector": "Consumer Discretionary",
+        "industry": "Auto Components",
+        "market_cap": 3280.0,
+        "cmp": 1155.85,
+        "pe": 29.5,
+        "pb": 4.2,
+        "de": 1.0,
+        "roe": 1.15,
+        "roce": 15.8,
+        "fii": 0.06,
+        "dii": 0.98,
+        "promoter": 70.45,
+        "catalyst": "Acquiring Hindustan Composites' friction business slump sale deal.",
+        "revenue_impact": "\u20b9315 Cr revenue gain.",
+        "pat_impact": "\u20b930 Cr PAT gain.",
+        "timeline": "End Q2 FY27.",
+        "prob_risk": "90% probability | Low execution risk.",
+        "forecasts": {
+          "revenue_before": 3862.92,
+          "revenue_after": 4177.96,
+          "revenue_change": 8.16,
+          "pat_before": 145.76,
+          "pat_after": 175.98,
+          "pat_change": 20.73,
+          "eps_before": 38.89,
+          "eps_after": 46.93,
+          "eps_change": 20.67
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 16,
+          "execution": 15,
+          "margin": 12,
+          "tailwind": 8,
+          "balance": 8,
+          "promoter": 4,
+          "total": 81
+        },
+        "reaction": {
+          "expectation": "Stable margins.",
+          "implication": "Acquisition gives friction leadership.",
+          "history": "1-Day Move: +4.8%"
+        },
+        "actions": {
+          "entry": "\u20b91,140 - \u20b91,180",
+          "target": "\u20b91,450",
+          "stop": "\u20b91,100",
+          "conviction": "8.0/10",
+          "position": "8%"
+        }
+      }
+    ],
+    "negative": [
+      {
+        "symbol": "APARINDS",
+        "name": "Apar Industries Ltd",
+        "sector": "Industrials",
+        "industry": "Electrical Equipment",
+        "market_cap": 61876.36,
+        "cmp": 15695.0,
+        "pe": 60.03,
+        "pb": 11.69,
+        "de": 0.18,
+        "roe": 21.29,
+        "roce": 30.72,
+        "fii": 9.37,
+        "dii": 24.15,
+        "promoter": 57.77,
+        "catalyst": "Fundraising approval of \u20b92,500 crore causing dilution overhang.",
+        "pat_downside": "Dilution of 4.2% EPS.",
+        "multiple_compression": "P/E correction risk.",
+        "downside_levels": "Key support at \u20b914,500.",
+        "action_rec": "WAIT"
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2415.52,
+        "price_change_pct": 5.47,
+        "volume": "405,856",
+        "volume_change_pct": 131.92
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3230.66,
+        "price_change_pct": -1.9,
+        "volume": "664,052",
+        "volume_change_pct": 148.64
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1544.08,
+        "price_change_pct": -4.27,
+        "volume": "1,161,738",
+        "volume_change_pct": 128.89
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1666.26,
+        "price_change_pct": 10.04,
+        "volume": "438,699",
+        "volume_change_pct": 179.86
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 925.43,
+        "price_change_pct": -1.14,
+        "volume": "318,538",
+        "volume_change_pct": 7.51
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 864.26,
+        "price_change_pct": -1.88,
+        "volume": "1,256,588",
+        "volume_change_pct": 102.06
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 580.02,
+        "price_change_pct": -1.23,
+        "volume": "1,162,348",
+        "volume_change_pct": 124.29
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5098.12,
+        "price_change_pct": 2.0,
+        "volume": "1,053,806",
+        "volume_change_pct": 162.63
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 435.54,
+        "price_change_pct": -3.44,
+        "volume": "748,312",
+        "volume_change_pct": 85.04
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 958.15,
+        "price_change_pct": 2.27,
+        "volume": "1,314,397",
+        "volume_change_pct": 99.23
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2340.45,
+        "price_change_pct": 10.43,
+        "volume": "400,241",
+        "volume_change_pct": 81.31
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2555.47,
+        "price_change_pct": -0.97,
+        "volume": "668,397",
+        "volume_change_pct": 99.7
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 7116.49,
+        "price_change_pct": 2.49,
+        "volume": "1,452,321",
+        "volume_change_pct": 188.31
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1010.5,
+        "price_change_pct": 0.37,
+        "volume": "1,035,942",
+        "volume_change_pct": 154.26
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9513.84,
+        "price_change_pct": 9.84,
+        "volume": "1,122,551",
+        "volume_change_pct": 166.1
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3036.67,
+        "price_change_pct": 7.63,
+        "volume": "1,308,904",
+        "volume_change_pct": 140.55
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8214.08,
+        "price_change_pct": -2.24,
+        "volume": "825,225",
+        "volume_change_pct": 124.83
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 189.23,
+        "price_change_pct": 10.94,
+        "volume": "410,745",
+        "volume_change_pct": 66.44
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 232.56,
+        "price_change_pct": 3.89,
+        "volume": "856,293",
+        "volume_change_pct": 177.46
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 239.19,
+        "price_change_pct": 10.09,
+        "volume": "410,838",
+        "volume_change_pct": 41.47
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 159.67,
+        "price_change_pct": 6.27,
+        "volume": "513,078",
+        "volume_change_pct": 121.64
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 113.33,
+        "price_change_pct": 5.2,
+        "volume": "1,165,189",
+        "volume_change_pct": 45.93
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 766.92,
+        "price_change_pct": 1.62,
+        "volume": "364,990",
+        "volume_change_pct": 15.67
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 22243.03,
+        "price_change_pct": -4.93,
+        "volume": "623,590",
+        "volume_change_pct": 69.23
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3330.14,
+        "price_change_pct": 2.04,
+        "volume": "560,104",
+        "volume_change_pct": 98.96
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1460.79,
+        "price_change_pct": 9.17,
+        "volume": "1,475,517",
+        "volume_change_pct": 38.41
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1158.39,
+        "price_change_pct": 8.71,
+        "volume": "1,019,620",
+        "volume_change_pct": 136.49
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 375.55,
+        "price_change_pct": 7.58,
+        "volume": "593,231",
+        "volume_change_pct": 9.61
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1105.22,
+        "price_change_pct": 8.43,
+        "volume": "867,163",
+        "volume_change_pct": 162.46
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 747.82,
+        "price_change_pct": 10.73,
+        "volume": "1,478,707",
+        "volume_change_pct": 109.34
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1744.94,
+        "price_change_pct": -0.3,
+        "volume": "509,093",
+        "volume_change_pct": 33.97
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 418.77,
+        "price_change_pct": 11.04,
+        "volume": "545,471",
+        "volume_change_pct": 171.86
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 366.62,
+        "price_change_pct": 5.85,
+        "volume": "1,045,733",
+        "volume_change_pct": 14.82
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1006.01,
+        "price_change_pct": 6.73,
+        "volume": "392,571",
+        "volume_change_pct": 177.79
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 852.33,
+        "price_change_pct": -3.97,
+        "volume": "445,299",
+        "volume_change_pct": 162.33
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1321.84,
+        "price_change_pct": -2.69,
+        "volume": "1,311,949",
+        "volume_change_pct": 91.78
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2826.97,
+        "price_change_pct": -3.73,
+        "volume": "765,784",
+        "volume_change_pct": 129.01
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3195.96,
+        "price_change_pct": 8.4,
+        "volume": "1,479,304",
+        "volume_change_pct": 50.9
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1360.03,
+        "price_change_pct": -4.85,
+        "volume": "1,271,994",
+        "volume_change_pct": 244.48
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4876.85,
+        "price_change_pct": -2.43,
+        "volume": "1,065,757",
+        "volume_change_pct": 246.29
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3655.05,
+        "price_change_pct": -3.47,
+        "volume": "1,220,570",
+        "volume_change_pct": 184.99
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4989.93,
+        "price_change_pct": -4.47,
+        "volume": "1,112,544",
+        "volume_change_pct": 112.42
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5216.5,
+        "price_change_pct": -2.24,
+        "volume": "582,465",
+        "volume_change_pct": 57.32
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4674.12,
+        "price_change_pct": 9.93,
+        "volume": "436,130",
+        "volume_change_pct": 239.19
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3677.85,
+        "price_change_pct": -3.65,
+        "volume": "269,950",
+        "volume_change_pct": 17.31
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1387.93,
+        "price_change_pct": 6.18,
+        "volume": "369,642",
+        "volume_change_pct": 190.88
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 469.01,
+        "price_change_pct": 9.74,
+        "volume": "882,833",
+        "volume_change_pct": 45.41
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1213.86,
+        "price_change_pct": -2.71,
+        "volume": "760,141",
+        "volume_change_pct": 183.91
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "price": 226.98,
+        "price_change_pct": -0.57,
+        "volume": "986,503",
+        "volume_change_pct": 48.64
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "price": 400.19,
+        "price_change_pct": -1.51,
+        "volume": "278,825",
+        "volume_change_pct": -4.32
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "price": 394.65,
+        "price_change_pct": 0.91,
+        "volume": "1,175,685",
+        "volume_change_pct": 168.59
+      },
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "price": 1333.4,
+        "price_change_pct": -4.07,
+        "volume": "1,491,846",
+        "volume_change_pct": 105.71
+      },
+      {
+        "symbol": "KEC",
+        "name": "KEC International Ltd",
+        "price": 515.44,
+        "price_change_pct": 11.11,
+        "volume": "103,932",
+        "volume_change_pct": 248.58
+      }
+    ]
+  },
+  {
+    "date": "29-06-2026",
+    "cutoff": "16:00 IST",
+    "total_screened": 55,
+    "positive_count": 1,
+    "negative_count": 1,
+    "matrix": [
+      {
+        "symbol": "INTELLECT",
+        "entry": "\u20b9700 - \u20b9715",
+        "target": "\u20b9950",
+        "stop": "\u20b9650",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "IGL",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 4.0,
+        "action": "REDUCE"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "INTELLECT",
+        "name": "Intellect Design Arena Ltd",
+        "sector": "Information Technology",
+        "industry": "IT - Software",
+        "market_cap": 10000.0,
+        "cmp": 717.25,
+        "pe": 29.0,
+        "pb": 3.15,
+        "de": 0.05,
+        "roe": 13.1,
+        "roce": 15.2,
+        "fii": 25.5,
+        "dii": 7.1,
+        "promoter": 29.73,
+        "catalyst": "Secured major core retail banking replacement contract in Canada.",
+        "revenue_impact": "\u20b990 Cr annually.",
+        "pat_impact": "\u20b922 Cr PAT accretion.",
+        "timeline": "Q1 FY27.",
+        "prob_risk": "85% probability | Medium execution risk.",
+        "forecasts": {
+          "revenue_before": 3529.6,
+          "revenue_after": 3619.6,
+          "revenue_change": 2.55,
+          "pat_before": 486.87,
+          "pat_after": 508.87,
+          "pat_change": 4.52,
+          "eps_before": 34.0,
+          "eps_after": 35.54,
+          "eps_change": 4.53
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 17,
+          "execution": 16,
+          "margin": 12,
+          "tailwind": 7,
+          "balance": 9,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "Normal pipeline wins.",
+          "implication": "Validates North American expansion capabilities.",
+          "history": "1-Day Move: +3.0%"
+        },
+        "actions": {
+          "entry": "\u20b9700 - \u20b9715",
+          "target": "\u20b9950",
+          "stop": "\u20b9650",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      }
+    ],
+    "negative": [
+      {
+        "symbol": "IGL",
+        "name": "Indraprastha Gas Ltd",
+        "sector": "Energy",
+        "industry": "Gas Supplier",
+        "market_cap": 23000.0,
+        "cmp": 164.78,
+        "pe": 15.1,
+        "pb": 2.05,
+        "de": 0.01,
+        "roe": 20.6,
+        "roce": 19.4,
+        "fii": 17.0,
+        "dii": 23.2,
+        "promoter": 45.0,
+        "catalyst": "Proposed Delhi EV Policy draft review updates cause structural margin fears.",
+        "pat_downside": "Volume drop risk of 10% next 2 years.",
+        "multiple_compression": "P/E de-rating from 15x to 12x.",
+        "downside_levels": "Support at \u20b9150.",
+        "action_rec": "REDUCE"
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2496.95,
+        "price_change_pct": 2.76,
+        "volume": "500,681",
+        "volume_change_pct": 167.61
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3262.95,
+        "price_change_pct": 7.57,
+        "volume": "1,422,225",
+        "volume_change_pct": 86.29
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1564.01,
+        "price_change_pct": 9.83,
+        "volume": "298,908",
+        "volume_change_pct": 114.61
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1625.72,
+        "price_change_pct": 4.92,
+        "volume": "101,850",
+        "volume_change_pct": -3.32
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 947.18,
+        "price_change_pct": 6.75,
+        "volume": "1,323,371",
+        "volume_change_pct": 123.71
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 868.86,
+        "price_change_pct": 1.96,
+        "volume": "1,267,925",
+        "volume_change_pct": 176.59
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 578.03,
+        "price_change_pct": 8.36,
+        "volume": "1,250,635",
+        "volume_change_pct": 189.41
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5123.98,
+        "price_change_pct": -3.54,
+        "volume": "474,819",
+        "volume_change_pct": 138.79
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 447.85,
+        "price_change_pct": 5.51,
+        "volume": "1,045,523",
+        "volume_change_pct": 203.8
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 978.22,
+        "price_change_pct": 10.41,
+        "volume": "1,157,813",
+        "volume_change_pct": 219.95
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2387.09,
+        "price_change_pct": 3.99,
+        "volume": "1,147,799",
+        "volume_change_pct": 63.57
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2598.08,
+        "price_change_pct": -2.53,
+        "volume": "931,097",
+        "volume_change_pct": 120.9
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 7219.15,
+        "price_change_pct": 3.18,
+        "volume": "779,954",
+        "volume_change_pct": 10.62
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1032.77,
+        "price_change_pct": 6.89,
+        "volume": "238,857",
+        "volume_change_pct": 66.03
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9563.75,
+        "price_change_pct": -2.89,
+        "volume": "1,231,326",
+        "volume_change_pct": 188.03
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3000.63,
+        "price_change_pct": 1.52,
+        "volume": "91,955",
+        "volume_change_pct": 130.73
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8231.8,
+        "price_change_pct": 1.7,
+        "volume": "981,583",
+        "volume_change_pct": 54.38
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 192.96,
+        "price_change_pct": -2.0,
+        "volume": "143,190",
+        "volume_change_pct": 71.06
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 228.12,
+        "price_change_pct": -4.83,
+        "volume": "552,584",
+        "volume_change_pct": 134.83
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 241.18,
+        "price_change_pct": -1.11,
+        "volume": "860,039",
+        "volume_change_pct": 25.82
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 157.34,
+        "price_change_pct": 6.39,
+        "volume": "109,084",
+        "volume_change_pct": 111.51
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 114.22,
+        "price_change_pct": 4.42,
+        "volume": "1,467,617",
+        "volume_change_pct": -5.66
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 772.97,
+        "price_change_pct": 6.02,
+        "volume": "536,519",
+        "volume_change_pct": 127.16
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 22422.73,
+        "price_change_pct": 0.26,
+        "volume": "429,746",
+        "volume_change_pct": 33.2
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3281.97,
+        "price_change_pct": 8.89,
+        "volume": "118,330",
+        "volume_change_pct": 170.3
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1458.02,
+        "price_change_pct": 6.24,
+        "volume": "1,432,036",
+        "volume_change_pct": 165.78
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1152.83,
+        "price_change_pct": 0.65,
+        "volume": "1,373,601",
+        "volume_change_pct": 183.32
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 385.24,
+        "price_change_pct": 5.57,
+        "volume": "855,368",
+        "volume_change_pct": 151.13
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1104.9,
+        "price_change_pct": 2.29,
+        "volume": "656,235",
+        "volume_change_pct": 189.42
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 749.23,
+        "price_change_pct": 5.15,
+        "volume": "1,182,707",
+        "volume_change_pct": 69.47
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1762.35,
+        "price_change_pct": 3.86,
+        "volume": "888,278",
+        "volume_change_pct": 199.32
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 419.18,
+        "price_change_pct": 8.58,
+        "volume": "931,437",
+        "volume_change_pct": 22.44
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 359.4,
+        "price_change_pct": 2.55,
+        "volume": "1,478,503",
+        "volume_change_pct": 134.87
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1026.54,
+        "price_change_pct": 7.91,
+        "volume": "1,289,770",
+        "volume_change_pct": -12.55
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 839.59,
+        "price_change_pct": -4.68,
+        "volume": "749,450",
+        "volume_change_pct": 25.15
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1305.2,
+        "price_change_pct": 7.03,
+        "volume": "839,861",
+        "volume_change_pct": 213.13
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2773.21,
+        "price_change_pct": -4.8,
+        "volume": "1,300,342",
+        "volume_change_pct": 192.26
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3206.44,
+        "price_change_pct": -3.09,
+        "volume": "159,843",
+        "volume_change_pct": 21.39
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1360.41,
+        "price_change_pct": 0.96,
+        "volume": "150,974",
+        "volume_change_pct": 184.04
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4858.61,
+        "price_change_pct": -0.69,
+        "volume": "566,149",
+        "volume_change_pct": 52.12
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3772.07,
+        "price_change_pct": -3.46,
+        "volume": "666,213",
+        "volume_change_pct": 185.72
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4915.59,
+        "price_change_pct": 3.1,
+        "volume": "457,372",
+        "volume_change_pct": 93.98
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5289.12,
+        "price_change_pct": 4.83,
+        "volume": "1,029,856",
+        "volume_change_pct": 177.6
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4688.19,
+        "price_change_pct": 11.04,
+        "volume": "274,697",
+        "volume_change_pct": 79.26
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3695.22,
+        "price_change_pct": 11.95,
+        "volume": "1,127,975",
+        "volume_change_pct": 60.39
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1394.32,
+        "price_change_pct": 2.83,
+        "volume": "159,715",
+        "volume_change_pct": 159.79
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 464.99,
+        "price_change_pct": -2.72,
+        "volume": "422,651",
+        "volume_change_pct": 123.3
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1217.15,
+        "price_change_pct": 5.32,
+        "volume": "731,604",
+        "volume_change_pct": 62.05
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "price": 230.53,
+        "price_change_pct": 0.59,
+        "volume": "311,968",
+        "volume_change_pct": 13.59
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "price": 402.85,
+        "price_change_pct": 0.34,
+        "volume": "1,001,320",
+        "volume_change_pct": 204.09
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "price": 398.77,
+        "price_change_pct": -2.5,
+        "volume": "728,600",
+        "volume_change_pct": 218.13
+      },
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "price": 1367.4,
+        "price_change_pct": -0.33,
+        "volume": "1,226,851",
+        "volume_change_pct": 90.89
+      },
+      {
+        "symbol": "KEC",
+        "name": "KEC International Ltd",
+        "price": 513.31,
+        "price_change_pct": 6.39,
+        "volume": "674,749",
+        "volume_change_pct": 26.64
+      },
+      {
+        "symbol": "RITES",
+        "name": "Rites Ltd",
+        "price": 235.36,
+        "price_change_pct": 0.69,
+        "volume": "1,148,464",
+        "volume_change_pct": 69.9
+      }
+    ]
+  },
+  {
+    "date": "25-06-2026",
+    "cutoff": "16:00 IST",
+    "total_screened": 52,
+    "positive_count": 1,
+    "negative_count": 1,
+    "matrix": [
+      {
+        "symbol": "CSLFINANCE",
+        "entry": "\u20b9220 - \u20b9226",
+        "target": "\u20b9280",
+        "stop": "\u20b9205",
+        "conviction": 8.0,
+        "action": "ACCUMULATE"
+      },
+      {
+        "symbol": "COFORGE",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 4.5,
+        "action": "REDUCE"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "sector": "Financial Services",
+        "industry": "NBFC",
+        "market_cap": 515.0,
+        "cmp": 220.0,
+        "pe": 6.0,
+        "pb": 0.82,
+        "de": 1.15,
+        "roe": 12.5,
+        "roce": 13.3,
+        "fii": 0.16,
+        "dii": 2.91,
+        "promoter": 47.66,
+        "catalyst": "Board approved raising \u20b9120 Cr via private placement NCDs.",
+        "revenue_impact": "N/A",
+        "pat_impact": "Strong capital adequacy support.",
+        "timeline": "Immediate.",
+        "prob_risk": "95% probability | Low execution risk.",
+        "forecasts": {
+          "revenue_before": 256.06,
+          "revenue_after": 256.06,
+          "revenue_change": 0.0,
+          "pat_before": 82.41,
+          "pat_after": 82.41,
+          "pat_change": 0.0,
+          "eps_before": 37.8,
+          "eps_after": 37.8,
+          "eps_change": 0.0
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 18,
+          "execution": 15,
+          "margin": 10,
+          "tailwind": 7,
+          "balance": 10,
+          "promoter": 4,
+          "total": 82
+        },
+        "reaction": {
+          "expectation": "Capital raises.",
+          "implication": "Prepares balance sheet for higher credit disbursements.",
+          "history": "1-Day Move: +1.5%"
+        },
+        "actions": {
+          "entry": "\u20b9220 - \u20b9226",
+          "target": "\u20b9280",
+          "stop": "\u20b9205",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      }
+    ],
+    "negative": [
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "sector": "Information Technology",
+        "industry": "IT - Software",
+        "market_cap": 25000.0,
+        "cmp": 1370.7,
+        "pe": 32.0,
+        "pb": 5.1,
+        "de": 0.25,
+        "roe": 18.0,
+        "roce": 22.0,
+        "fii": 15.0,
+        "dii": 20.0,
+        "promoter": 40.0,
+        "catalyst": "Fears of banking spending cuts across key US/Europe clients.",
+        "pat_downside": "EPS revision down by 5%.",
+        "multiple_compression": "De-rating risk.",
+        "downside_levels": "Support at \u20b91,250.",
+        "action_rec": "REDUCE"
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2495.08,
+        "price_change_pct": 9.82,
+        "volume": "527,358",
+        "volume_change_pct": 88.62
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3146.67,
+        "price_change_pct": -2.87,
+        "volume": "85,071",
+        "volume_change_pct": 226.81
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1515.66,
+        "price_change_pct": -2.5,
+        "volume": "210,107",
+        "volume_change_pct": 158.66
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1638.76,
+        "price_change_pct": 5.97,
+        "volume": "475,862",
+        "volume_change_pct": 139.1
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 925.95,
+        "price_change_pct": 0.48,
+        "volume": "1,353,225",
+        "volume_change_pct": 30.46
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 872.93,
+        "price_change_pct": -4.31,
+        "volume": "984,076",
+        "volume_change_pct": 127.13
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 574.39,
+        "price_change_pct": -1.94,
+        "volume": "1,242,399",
+        "volume_change_pct": -4.65
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5005.82,
+        "price_change_pct": 8.36,
+        "volume": "309,927",
+        "volume_change_pct": 204.44
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 435.64,
+        "price_change_pct": 2.05,
+        "volume": "201,241",
+        "volume_change_pct": 77.72
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 989.07,
+        "price_change_pct": -1.6,
+        "volume": "248,499",
+        "volume_change_pct": -4.14
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2365.75,
+        "price_change_pct": 8.69,
+        "volume": "1,198,381",
+        "volume_change_pct": 111.49
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2561.74,
+        "price_change_pct": -1.27,
+        "volume": "361,599",
+        "volume_change_pct": 32.52
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 7106.44,
+        "price_change_pct": -4.32,
+        "volume": "843,840",
+        "volume_change_pct": -6.63
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1018.46,
+        "price_change_pct": -1.39,
+        "volume": "977,615",
+        "volume_change_pct": 7.39
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9368.52,
+        "price_change_pct": -4.83,
+        "volume": "561,070",
+        "volume_change_pct": 17.69
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3046.55,
+        "price_change_pct": 4.54,
+        "volume": "926,426",
+        "volume_change_pct": 152.09
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8215.55,
+        "price_change_pct": 4.09,
+        "volume": "954,856",
+        "volume_change_pct": 67.22
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 192.6,
+        "price_change_pct": 6.8,
+        "volume": "1,069,595",
+        "volume_change_pct": 122.58
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 230.21,
+        "price_change_pct": 7.47,
+        "volume": "1,264,399",
+        "volume_change_pct": 193.0
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 237.64,
+        "price_change_pct": -4.61,
+        "volume": "1,065,898",
+        "volume_change_pct": 218.37
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 157.6,
+        "price_change_pct": -1.72,
+        "volume": "561,619",
+        "volume_change_pct": 141.43
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 116.44,
+        "price_change_pct": 5.41,
+        "volume": "692,929",
+        "volume_change_pct": 12.11
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 789.33,
+        "price_change_pct": -2.15,
+        "volume": "204,500",
+        "volume_change_pct": 208.61
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 21569.96,
+        "price_change_pct": 6.72,
+        "volume": "492,964",
+        "volume_change_pct": 249.85
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3285.46,
+        "price_change_pct": 4.2,
+        "volume": "551,708",
+        "volume_change_pct": 7.71
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1433.24,
+        "price_change_pct": -1.08,
+        "volume": "573,109",
+        "volume_change_pct": 141.67
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1168.72,
+        "price_change_pct": 7.48,
+        "volume": "1,361,640",
+        "volume_change_pct": -0.52
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 380.09,
+        "price_change_pct": -1.11,
+        "volume": "1,163,141",
+        "volume_change_pct": 227.22
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1119.09,
+        "price_change_pct": 7.06,
+        "volume": "66,620",
+        "volume_change_pct": 3.98
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 751.38,
+        "price_change_pct": 4.56,
+        "volume": "879,005",
+        "volume_change_pct": 44.78
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1749.48,
+        "price_change_pct": -4.45,
+        "volume": "167,359",
+        "volume_change_pct": 89.45
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 415.24,
+        "price_change_pct": 1.47,
+        "volume": "1,335,582",
+        "volume_change_pct": 102.1
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 353.84,
+        "price_change_pct": 3.72,
+        "volume": "1,106,104",
+        "volume_change_pct": 79.29
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1031.27,
+        "price_change_pct": 10.56,
+        "volume": "1,012,990",
+        "volume_change_pct": 244.95
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 829.1,
+        "price_change_pct": -0.41,
+        "volume": "111,727",
+        "volume_change_pct": 54.43
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1301.45,
+        "price_change_pct": 2.71,
+        "volume": "423,290",
+        "volume_change_pct": 28.5
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2798.6,
+        "price_change_pct": -2.9,
+        "volume": "1,485,641",
+        "volume_change_pct": 1.13
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3175.52,
+        "price_change_pct": -3.92,
+        "volume": "750,297",
+        "volume_change_pct": 16.56
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1396.53,
+        "price_change_pct": 3.32,
+        "volume": "822,744",
+        "volume_change_pct": 48.82
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4837.22,
+        "price_change_pct": 9.61,
+        "volume": "623,487",
+        "volume_change_pct": 10.13
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3673.81,
+        "price_change_pct": 0.32,
+        "volume": "974,524",
+        "volume_change_pct": 218.11
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4942.16,
+        "price_change_pct": 3.5,
+        "volume": "484,776",
+        "volume_change_pct": 148.85
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5144.61,
+        "price_change_pct": 4.65,
+        "volume": "385,420",
+        "volume_change_pct": 13.06
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4567.3,
+        "price_change_pct": 6.23,
+        "volume": "935,928",
+        "volume_change_pct": 65.38
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3727.89,
+        "price_change_pct": -1.26,
+        "volume": "485,910",
+        "volume_change_pct": 237.7
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1390.98,
+        "price_change_pct": -3.31,
+        "volume": "1,143,777",
+        "volume_change_pct": 182.46
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 466.64,
+        "price_change_pct": -2.52,
+        "volume": "550,235",
+        "volume_change_pct": 179.86
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1210.13,
+        "price_change_pct": 0.63,
+        "volume": "503,829",
+        "volume_change_pct": 174.66
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "price": 224.47,
+        "price_change_pct": -0.16,
+        "volume": "1,315,019",
+        "volume_change_pct": 107.74
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "price": 395.81,
+        "price_change_pct": 4.44,
+        "volume": "652,041",
+        "volume_change_pct": 30.55
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "price": 398.84,
+        "price_change_pct": 0.02,
+        "volume": "1,193,329",
+        "volume_change_pct": 148.33
+      },
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "price": 1336.5,
+        "price_change_pct": -2.9,
+        "volume": "1,189,659",
+        "volume_change_pct": 49.85
+      }
+    ]
+  },
+  {
+    "date": "24-06-2026",
+    "cutoff": "16:00 IST",
+    "total_screened": 50,
+    "positive_count": 2,
+    "negative_count": 0,
+    "matrix": [
+      {
+        "symbol": "KEC",
+        "entry": "\u20b9500 - \u20b9515",
+        "target": "\u20b9600",
+        "stop": "\u20b9455",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "CEIGALL",
+        "entry": "\u20b9370 - \u20b9385",
+        "target": "\u20b9500",
+        "stop": "\u20b9340",
+        "conviction": 8.0,
+        "action": "BUY"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "KEC",
+        "name": "KEC International Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 13500.0,
+        "cmp": 518.5,
+        "pe": 22.5,
+        "pb": 3.15,
+        "de": 0.85,
+        "roe": 8.4,
+        "roce": 23.3,
+        "fii": 12.0,
+        "dii": 18.15,
+        "promoter": 57.7,
+        "catalyst": "Secured major T&D and cabling contracts worth \u20b91,024 crore.",
+        "revenue_impact": "\u20b91,024 Cr.",
+        "pat_impact": "PAT accretion of 4.3%.",
+        "timeline": "Next 12 months.",
+        "prob_risk": "90% probability | Low execution risk.",
+        "forecasts": {
+          "revenue_before": 23505.5,
+          "revenue_after": 24529.5,
+          "revenue_change": 4.35,
+          "pat_before": 608.73,
+          "pat_after": 634.73,
+          "pat_change": 4.27,
+          "eps_before": 22.75,
+          "eps_after": 23.72,
+          "eps_change": 4.26
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 16,
+          "execution": 16,
+          "margin": 9,
+          "tailwind": 9,
+          "balance": 8,
+          "promoter": 4,
+          "total": 80
+        },
+        "reaction": {
+          "expectation": "Continuous order wins.",
+          "implication": "Improves order book visibility.",
+          "history": "1-Day Move: +2.5%"
+        },
+        "actions": {
+          "entry": "\u20b9500 - \u20b9515",
+          "target": "\u20b9600",
+          "stop": "\u20b9455",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      },
+      {
+        "symbol": "CEIGALL",
+        "name": "Ceigall India Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 6700.0,
+        "cmp": 387.5,
+        "pe": 21.5,
+        "pb": 3.1,
+        "de": 0.6,
+        "roe": 33.5,
+        "roce": 19.2,
+        "fii": 9.0,
+        "dii": 21.79,
+        "promoter": 57.77,
+        "catalyst": "Secured road bypass construction contract from Delhi PWD for \u20b9410 crore.",
+        "revenue_impact": "\u20b9410 Cr.",
+        "pat_impact": "PAT accretion of 10.2%.",
+        "timeline": "18 months.",
+        "prob_risk": "85% probability | Medium execution risk.",
+        "forecasts": {
+          "revenue_before": 4022.4,
+          "revenue_after": 4432.4,
+          "revenue_change": 10.19,
+          "pat_before": 307.82,
+          "pat_after": 339.2,
+          "pat_change": 10.19,
+          "eps_before": 17.9,
+          "eps_after": 19.72,
+          "eps_change": 10.17
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 18,
+          "execution": 15,
+          "margin": 11,
+          "tailwind": 9,
+          "balance": 8,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "Road tender bids.",
+          "implication": "Strengthens regional footprints.",
+          "history": "1-Day Move: +4.0%"
+        },
+        "actions": {
+          "entry": "\u20b9370 - \u20b9385",
+          "target": "\u20b9500",
+          "stop": "\u20b9340",
+          "conviction": "8.0/10",
+          "position": "7%"
+        }
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2487.05,
+        "price_change_pct": 0.94,
+        "volume": "277,389",
+        "volume_change_pct": 237.17
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3185.89,
+        "price_change_pct": 8.06,
+        "volume": "751,914",
+        "volume_change_pct": 62.57
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1561.55,
+        "price_change_pct": -2.18,
+        "volume": "359,470",
+        "volume_change_pct": 11.5
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1643.14,
+        "price_change_pct": 10.83,
+        "volume": "952,021",
+        "volume_change_pct": 148.13
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 942.28,
+        "price_change_pct": 3.45,
+        "volume": "1,468,969",
+        "volume_change_pct": 45.22
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 897.17,
+        "price_change_pct": 5.4,
+        "volume": "1,152,609",
+        "volume_change_pct": 228.09
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 569.82,
+        "price_change_pct": 0.56,
+        "volume": "1,360,345",
+        "volume_change_pct": 234.68
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5071.09,
+        "price_change_pct": 7.34,
+        "volume": "1,460,387",
+        "volume_change_pct": 218.15
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 448.38,
+        "price_change_pct": 11.59,
+        "volume": "873,029",
+        "volume_change_pct": 238.45
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 984.71,
+        "price_change_pct": 4.65,
+        "volume": "1,372,474",
+        "volume_change_pct": 150.96
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2380.65,
+        "price_change_pct": 3.76,
+        "volume": "1,287,430",
+        "volume_change_pct": 61.48
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2639.94,
+        "price_change_pct": 8.83,
+        "volume": "1,147,135",
+        "volume_change_pct": 170.17
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 6993.28,
+        "price_change_pct": 2.12,
+        "volume": "659,595",
+        "volume_change_pct": 172.13
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1022.67,
+        "price_change_pct": 10.66,
+        "volume": "1,207,953",
+        "volume_change_pct": 112.49
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9607.49,
+        "price_change_pct": 9.75,
+        "volume": "1,270,487",
+        "volume_change_pct": 188.26
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3055.84,
+        "price_change_pct": -1.54,
+        "volume": "1,328,578",
+        "volume_change_pct": 215.05
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8140.92,
+        "price_change_pct": 7.3,
+        "volume": "996,258",
+        "volume_change_pct": 191.28
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 190.04,
+        "price_change_pct": -2.16,
+        "volume": "118,092",
+        "volume_change_pct": 4.83
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 231.24,
+        "price_change_pct": 1.05,
+        "volume": "693,270",
+        "volume_change_pct": 55.94
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 237.52,
+        "price_change_pct": 10.68,
+        "volume": "918,210",
+        "volume_change_pct": 65.19
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 162.33,
+        "price_change_pct": -3.09,
+        "volume": "277,819",
+        "volume_change_pct": 115.41
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 113.47,
+        "price_change_pct": 9.72,
+        "volume": "762,898",
+        "volume_change_pct": 8.08
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 788.15,
+        "price_change_pct": -0.13,
+        "volume": "508,328",
+        "volume_change_pct": 47.36
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 21665.87,
+        "price_change_pct": 1.19,
+        "volume": "1,137,146",
+        "volume_change_pct": 40.96
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3315.51,
+        "price_change_pct": -0.41,
+        "volume": "297,512",
+        "volume_change_pct": 114.14
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1460.65,
+        "price_change_pct": 9.24,
+        "volume": "1,171,699",
+        "volume_change_pct": 220.58
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1172.15,
+        "price_change_pct": 5.21,
+        "volume": "350,492",
+        "volume_change_pct": 186.62
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 381.18,
+        "price_change_pct": -4.16,
+        "volume": "974,661",
+        "volume_change_pct": 210.0
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1135.95,
+        "price_change_pct": 7.76,
+        "volume": "1,440,275",
+        "volume_change_pct": 190.48
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 735.51,
+        "price_change_pct": -4.75,
+        "volume": "737,009",
+        "volume_change_pct": 155.51
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1768.54,
+        "price_change_pct": 8.76,
+        "volume": "536,645",
+        "volume_change_pct": 49.79
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 426.93,
+        "price_change_pct": 8.74,
+        "volume": "187,940",
+        "volume_change_pct": 191.11
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 364.68,
+        "price_change_pct": 10.59,
+        "volume": "123,747",
+        "volume_change_pct": 247.53
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1000.93,
+        "price_change_pct": -3.5,
+        "volume": "241,974",
+        "volume_change_pct": 165.79
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 833.73,
+        "price_change_pct": 9.12,
+        "volume": "978,086",
+        "volume_change_pct": 102.9
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1308.06,
+        "price_change_pct": -2.07,
+        "volume": "54,639",
+        "volume_change_pct": -8.16
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2835.85,
+        "price_change_pct": 0.14,
+        "volume": "993,765",
+        "volume_change_pct": 177.95
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3159.79,
+        "price_change_pct": -0.79,
+        "volume": "112,558",
+        "volume_change_pct": 80.98
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1373.28,
+        "price_change_pct": 5.2,
+        "volume": "120,738",
+        "volume_change_pct": 176.33
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4721.66,
+        "price_change_pct": 2.67,
+        "volume": "993,149",
+        "volume_change_pct": 119.81
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3742.18,
+        "price_change_pct": -4.06,
+        "volume": "1,337,543",
+        "volume_change_pct": 196.33
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4922.47,
+        "price_change_pct": 7.19,
+        "volume": "1,471,249",
+        "volume_change_pct": 107.43
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5273.35,
+        "price_change_pct": 4.58,
+        "volume": "252,496",
+        "volume_change_pct": 224.74
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4542.1,
+        "price_change_pct": -4.79,
+        "volume": "1,149,963",
+        "volume_change_pct": 128.66
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3680.42,
+        "price_change_pct": -3.88,
+        "volume": "100,232",
+        "volume_change_pct": 111.68
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1366.58,
+        "price_change_pct": 11.77,
+        "volume": "639,140",
+        "volume_change_pct": 132.18
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 461.86,
+        "price_change_pct": 3.41,
+        "volume": "418,865",
+        "volume_change_pct": 160.6
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1204.64,
+        "price_change_pct": 11.62,
+        "volume": "600,783",
+        "volume_change_pct": 170.68
+      },
+      {
+        "symbol": "CSLFINANCE",
+        "name": "CSL Finance Ltd",
+        "price": 227.91,
+        "price_change_pct": 0.0,
+        "volume": "102,151",
+        "volume_change_pct": 226.93
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank Ltd",
+        "price": 395.78,
+        "price_change_pct": 3.02,
+        "volume": "1,283,469",
+        "volume_change_pct": 93.24
+      }
+    ]
+  },
+  {
+    "date": "23-06-2026",
+    "cutoff": "16:00 IST",
+    "total_screened": 48,
+    "positive_count": 2,
+    "negative_count": 1,
+    "matrix": [
+      {
+        "symbol": "KPIL",
+        "entry": "\u20b91,280 - \u20b91,320",
+        "target": "\u20b91,600",
+        "stop": "\u20b91,180",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "RITES",
+        "entry": "\u20b9200 - \u20b9215",
+        "target": "\u20b9270",
+        "stop": "\u20b9190",
+        "conviction": 8.0,
+        "action": "BUY"
+      },
+      {
+        "symbol": "TATAELXSI",
+        "entry": "N/A",
+        "target": "N/A",
+        "stop": "N/A",
+        "conviction": 4.0,
+        "action": "REDUCE"
+      }
+    ],
+    "positive": [
+      {
+        "symbol": "KPIL",
+        "name": "Kalpataru Projects International Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 22500.0,
+        "cmp": 1315.0,
+        "pe": 22.0,
+        "pb": 3.0,
+        "de": 0.45,
+        "roe": 10.0,
+        "roce": 20.5,
+        "fii": 9.37,
+        "dii": 24.15,
+        "promoter": 57.77,
+        "catalyst": "Secured major power transmission line orders in South America worth \u20b91,120 crore.",
+        "revenue_impact": "\u20b91,120 Cr.",
+        "pat_impact": "PAT accretion of 4.1%.",
+        "timeline": "24 months.",
+        "prob_risk": "90% probability | Medium execution risk.",
+        "forecasts": {
+          "revenue_before": 27247.9,
+          "revenue_after": 28367.9,
+          "revenue_change": 4.11,
+          "pat_before": 1030.6,
+          "pat_after": 1072.87,
+          "pat_change": 4.1,
+          "eps_before": 60.91,
+          "eps_after": 63.4,
+          "eps_change": 4.09
+        },
+        "score": {
+          "binding": 18,
+          "visibility": 17,
+          "execution": 16,
+          "margin": 10,
+          "tailwind": 9,
+          "balance": 9,
+          "promoter": 4,
+          "total": 83
+        },
+        "reaction": {
+          "expectation": "International grid wins.",
+          "implication": "Expands overseas transmission revenue.",
+          "history": "1-Day Move: +3.0%"
+        },
+        "actions": {
+          "entry": "\u20b91,280 - \u20b91,320",
+          "target": "\u20b91,600",
+          "stop": "\u20b91,180",
+          "conviction": "8.0/10",
+          "position": "8%"
+        }
+      },
+      {
+        "symbol": "RITES",
+        "name": "Rites Ltd",
+        "sector": "Industrials",
+        "industry": "Construction",
+        "market_cap": 10500.0,
+        "cmp": 207.37,
+        "pe": 27.0,
+        "pb": 3.6,
+        "de": 0.0,
+        "roe": 21.0,
+        "roce": 19.4,
+        "fii": 17.08,
+        "dii": 23.26,
+        "promoter": 45.0,
+        "catalyst": "Bagged railway siding engineering consultancy worth \u20b980 crore.",
+        "revenue_impact": "\u20b980 Cr.",
+        "pat_impact": "High margin PAT contribution of \u20b915 Cr.",
+        "timeline": "12 months.",
+        "prob_risk": "95% probability | Low execution risk.",
+        "forecasts": {
+          "revenue_before": 2415.08,
+          "revenue_after": 2495.08,
+          "revenue_change": 3.31,
+          "pat_before": 453.05,
+          "pat_after": 468.05,
+          "pat_change": 3.31,
+          "eps_before": 8.53,
+          "eps_after": 8.81,
+          "eps_change": 3.28
+        },
+        "score": {
+          "binding": 19,
+          "visibility": 17,
+          "execution": 17,
+          "margin": 13,
+          "tailwind": 7,
+          "balance": 10,
+          "promoter": 5,
+          "total": 84
+        },
+        "reaction": {
+          "expectation": "Rail capex consulting.",
+          "implication": "Reinforces siding consultancy dominance.",
+          "history": "1-Day Move: +2.8%"
+        },
+        "actions": {
+          "entry": "\u20b9200 - \u20b9215",
+          "target": "\u20b9270",
+          "stop": "\u20b9190",
+          "conviction": "8.0/10",
+          "position": "6%"
+        }
+      }
+    ],
+    "negative": [
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "sector": "Information Technology",
+        "industry": "IT - Software",
+        "market_cap": 23000.0,
+        "cmp": 3670.0,
+        "pe": 35.0,
+        "pb": 6.5,
+        "de": 0.05,
+        "roe": 15.0,
+        "roce": 18.0,
+        "fii": 11.0,
+        "dii": 14.0,
+        "promoter": 44.0,
+        "catalyst": "European automotive clients scale down SDV engineering design spending plans.",
+        "pat_downside": "EPS downside risk of 6%.",
+        "multiple_compression": "P/E contraction risk to 30x.",
+        "downside_levels": "Support at \u20b93,400.",
+        "action_rec": "REDUCE"
+      }
+    ],
+    "screened_list": [
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries Ltd",
+        "price": 2470.65,
+        "price_change_pct": 10.32,
+        "volume": "85,155",
+        "volume_change_pct": 132.18
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd",
+        "price": 3213.45,
+        "price_change_pct": 3.09,
+        "volume": "593,587",
+        "volume_change_pct": 198.19
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd",
+        "price": 1520.76,
+        "price_change_pct": 11.51,
+        "volume": "813,226",
+        "volume_change_pct": 100.74
+      },
+      {
+        "symbol": "HDFCBANK",
+        "name": "HDFC Bank Ltd",
+        "price": 1665.86,
+        "price_change_pct": -0.19,
+        "volume": "517,232",
+        "volume_change_pct": 182.83
+      },
+      {
+        "symbol": "ICICIBANK",
+        "name": "ICICI Bank Ltd",
+        "price": 921.75,
+        "price_change_pct": 3.23,
+        "volume": "338,192",
+        "volume_change_pct": 33.05
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "name": "Bharti Airtel Ltd",
+        "price": 875.24,
+        "price_change_pct": 0.98,
+        "volume": "653,980",
+        "volume_change_pct": 77.44
+      },
+      {
+        "symbol": "SBIN",
+        "name": "State Bank of India",
+        "price": 587.31,
+        "price_change_pct": -1.96,
+        "volume": "958,993",
+        "volume_change_pct": 7.62
+      },
+      {
+        "symbol": "LTI",
+        "name": "LTIMindtree Ltd",
+        "price": 5016.97,
+        "price_change_pct": 0.45,
+        "volume": "431,214",
+        "volume_change_pct": 194.23
+      },
+      {
+        "symbol": "ITC",
+        "name": "ITC Ltd",
+        "price": 437.77,
+        "price_change_pct": 6.69,
+        "volume": "701,261",
+        "volume_change_pct": 146.44
+      },
+      {
+        "symbol": "AXISBANK",
+        "name": "Axis Bank Ltd",
+        "price": 969.87,
+        "price_change_pct": 2.22,
+        "volume": "371,816",
+        "volume_change_pct": 221.21
+      },
+      {
+        "symbol": "LT",
+        "name": "Larsen & Toubro Ltd",
+        "price": 2349.16,
+        "price_change_pct": -2.35,
+        "volume": "446,769",
+        "volume_change_pct": 70.16
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "price": 2640.75,
+        "price_change_pct": -1.37,
+        "volume": "324,973",
+        "volume_change_pct": 68.83
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "price": 7225.59,
+        "price_change_pct": 5.04,
+        "volume": "1,365,580",
+        "volume_change_pct": 237.68
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharmaceutical Industries Ltd",
+        "price": 1022.03,
+        "price_change_pct": 2.7,
+        "volume": "856,705",
+        "volume_change_pct": 41.54
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd",
+        "price": 9470.06,
+        "price_change_pct": 5.7,
+        "volume": "821,196",
+        "volume_change_pct": 88.23
+      },
+      {
+        "symbol": "TITAN",
+        "name": "Titan Company Ltd",
+        "price": 3070.54,
+        "price_change_pct": 9.82,
+        "volume": "1,430,248",
+        "volume_change_pct": 174.14
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement Ltd",
+        "price": 8089.08,
+        "price_change_pct": -4.42,
+        "volume": "776,951",
+        "volume_change_pct": 127.5
+      },
+      {
+        "symbol": "NTPC",
+        "name": "NTPC Ltd",
+        "price": 186.7,
+        "price_change_pct": -3.4,
+        "volume": "1,180,080",
+        "volume_change_pct": 173.82
+      },
+      {
+        "symbol": "COALINDIA",
+        "name": "Coal India Ltd",
+        "price": 229.8,
+        "price_change_pct": 3.79,
+        "volume": "511,935",
+        "volume_change_pct": 130.62
+      },
+      {
+        "symbol": "POWERGRID",
+        "name": "Power Grid Corporation of India Ltd",
+        "price": 243.1,
+        "price_change_pct": -1.33,
+        "volume": "247,922",
+        "volume_change_pct": 183.33
+      },
+      {
+        "symbol": "ONGC",
+        "name": "Oil & Natural Gas Corporation Ltd",
+        "price": 157.53,
+        "price_change_pct": -1.16,
+        "volume": "665,659",
+        "volume_change_pct": 41.33
+      },
+      {
+        "symbol": "TATASTEEL",
+        "name": "Tata Steel Ltd",
+        "price": 113.28,
+        "price_change_pct": -4.63,
+        "volume": "1,190,728",
+        "volume_change_pct": 179.86
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "name": "JSW Steel Ltd",
+        "price": 773.98,
+        "price_change_pct": 9.68,
+        "volume": "632,413",
+        "volume_change_pct": 226.22
+      },
+      {
+        "symbol": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "price": 22434.11,
+        "price_change_pct": 8.83,
+        "volume": "55,232",
+        "volume_change_pct": 98.76
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "price": 3304.9,
+        "price_change_pct": -3.17,
+        "volume": "623,369",
+        "volume_change_pct": 207.13
+      },
+      {
+        "symbol": "M&M",
+        "name": "Mahindra & Mahindra Ltd",
+        "price": 1437.86,
+        "price_change_pct": -4.97,
+        "volume": "498,723",
+        "volume_change_pct": 60.93
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd",
+        "price": 1144.59,
+        "price_change_pct": 5.28,
+        "volume": "60,339",
+        "volume_change_pct": 125.29
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd",
+        "price": 382.42,
+        "price_change_pct": 8.64,
+        "volume": "754,827",
+        "volume_change_pct": 172.52
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd",
+        "price": 1135.59,
+        "price_change_pct": 0.51,
+        "volume": "120,737",
+        "volume_change_pct": 204.12
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "name": "Adani Ports & Special Economic Zone Ltd",
+        "price": 741.05,
+        "price_change_pct": 7.98,
+        "volume": "121,437",
+        "volume_change_pct": 16.29
+      },
+      {
+        "symbol": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "price": 1802.59,
+        "price_change_pct": 10.88,
+        "volume": "832,917",
+        "volume_change_pct": 146.86
+      },
+      {
+        "symbol": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "price": 418.57,
+        "price_change_pct": -4.15,
+        "volume": "721,443",
+        "volume_change_pct": 240.34
+      },
+      {
+        "symbol": "BPCL",
+        "name": "Bharat Petroleum Corporation Ltd",
+        "price": 364.11,
+        "price_change_pct": 2.85,
+        "volume": "1,306,801",
+        "volume_change_pct": 186.37
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd",
+        "price": 1021.47,
+        "price_change_pct": 1.62,
+        "volume": "1,337,904",
+        "volume_change_pct": -12.97
+      },
+      {
+        "symbol": "TATACONSUM",
+        "name": "Tata Consumer Products Ltd",
+        "price": 837.16,
+        "price_change_pct": 1.8,
+        "volume": "1,118,675",
+        "volume_change_pct": 61.78
+      },
+      {
+        "symbol": "SBILIFE",
+        "name": "SBI Life Insurance Company Ltd",
+        "price": 1320.38,
+        "price_change_pct": 3.1,
+        "volume": "904,387",
+        "volume_change_pct": 52.67
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "name": "Hero MotoCorp Ltd",
+        "price": 2820.79,
+        "price_change_pct": 8.31,
+        "volume": "631,933",
+        "volume_change_pct": 187.28
+      },
+      {
+        "symbol": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
+        "price": 3220.95,
+        "price_change_pct": 10.75,
+        "volume": "471,190",
+        "volume_change_pct": 74.36
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank Ltd",
+        "price": 1405.83,
+        "price_change_pct": 3.97,
+        "volume": "674,074",
+        "volume_change_pct": 27.62
+      },
+      {
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries Ltd",
+        "price": 4733.57,
+        "price_change_pct": 4.03,
+        "volume": "1,010,236",
+        "volume_change_pct": 102.82
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd",
+        "price": 3709.26,
+        "price_change_pct": 10.05,
+        "volume": "993,418",
+        "volume_change_pct": 17.18
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise Ltd",
+        "price": 4925.61,
+        "price_change_pct": 7.04,
+        "volume": "1,279,030",
+        "volume_change_pct": 143.38
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd",
+        "price": 5208.87,
+        "price_change_pct": 2.61,
+        "volume": "1,435,088",
+        "volume_change_pct": 8.59
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "price": 4617.16,
+        "price_change_pct": 1.8,
+        "volume": "501,528",
+        "volume_change_pct": 223.24
+      },
+      {
+        "symbol": "TATAELXSI",
+        "name": "Tata Elxsi Ltd",
+        "price": 3728.01,
+        "price_change_pct": -4.63,
+        "volume": "1,402,185",
+        "volume_change_pct": 244.1
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd",
+        "price": 1377.06,
+        "price_change_pct": 8.19,
+        "volume": "80,759",
+        "volume_change_pct": -0.76
+      },
+      {
+        "symbol": "HINDCOMPOS",
+        "name": "Hindustan Composites Ltd",
+        "price": 461.16,
+        "price_change_pct": 3.43,
+        "volume": "126,239",
+        "volume_change_pct": -0.86
+      },
+      {
+        "symbol": "RML",
+        "name": "Rane (Madras) Ltd",
+        "price": 1218.99,
+        "price_change_pct": 11.51,
+        "volume": "237,978",
+        "volume_change_pct": 248.87
+      }
+    ]
+  }
+]

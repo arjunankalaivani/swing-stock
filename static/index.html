@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swing Stock Catalyst Research Terminal</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="theme-light">
+    <!-- Overlay Loader for Scanner -->
+    <div id="scanner-overlay" class="overlay-loader hidden">
+        <div class="loader-content">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">mcp_market_scanner.sh</span>
+            </div>
+            <div class="terminal-body" id="terminal-log">
+                <p class="log-line">> Initiating Model Context Protocol connection to tapetide.com...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- App Container -->
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <span class="brand-logo"></span>
+                    <h2>RESEARCH PORTAL</h2>
+                </div>
+                <button class="toggle-btn" id="sidebar-toggle-btn">◀</button>
+            </div>
+            <div class="sidebar-content">
+                <div class="nav-section">
+                    <h3>DAILY ARCHIVES</h3>
+                    <ul class="archive-list" id="archive-list-container">
+                        <!-- Loaded dynamically -->
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <!-- Global Top Header Block -->
+            <header class="global-header">
+                <div class="header-main-row">
+                    <div class="title-left">
+                        <h2 class="report-h1">Daily Swing Stock Catalyst Intelligence</h2>
+                        <p class="report-subtitle">Quantitative assessment of corporate announcements, contract sizes, and regulatory adjustments.</p>
+                    </div>
+                    <div class="title-right">
+                        <div class="search-box">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" id="universal-search" placeholder="Search symbol, sector, tag (e.g. order win)...">
+                        </div>
+                        <button class="btn btn-primary" id="btn-generate-report">RUN DAILY SCAN</button>
+                    </div>
+                </div>
+                <!-- Navigation Tabs Bar -->
+                <div class="top-nav-bar">
+                    <button class="menu-btn" id="menu-btn">☰</button>
+                    <div class="portal-branding">UBS Research Terminal</div>
+                    <div class="nav-tabs">
+                        <button class="tab-btn active" id="btn-tab-report">DAILY REPORT</button>
+                        <button class="tab-btn" id="btn-tab-knowledgebase">INTELLIGENCE KNOWLEDGEBASE</button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Daily Report View -->
+            <div class="report-container-wrapper" id="report-view-wrapper">
+                <div class="report-viewer" id="report-viewer-content">
+                    <!-- Top Report Meta -->
+                    <div class="report-meta-header">
+                        <div class="meta-left">
+                            <div class="meta-row">
+                                <span class="meta-label">RESEARCH DIVISION:</span>
+                                <span class="meta-value">Global Markets Equity Research</span>
+                            </div>
+                            <div class="meta-row">
+                                <span class="meta-label">DATE GENERATED:</span>
+                                <span class="meta-value" id="report-date-value">01-07-2026</span>
+                            </div>
+                            <div class="meta-row">
+                                <span class="meta-label">DATA CUTOFF:</span>
+                                <span class="meta-value" id="report-cutoff-value">15:41 IST</span>
+                            </div>
+                        </div>
+                        <div class="meta-right">
+                            <span class="citibank-logo">UBS</span>
+                            <div class="classification">INSTITUTIONAL GRADE</div>
+                        </div>
+                    </div>
+
+                    <!-- Executive Summary Dashboard -->
+                    <section class="report-section">
+                        <h3 class="section-title">SECTION 1 — EXECUTIVE SUMMARY</h3>
+                        <div class="summary-dashboard">
+                            <div class="dash-card">
+                                <span class="dash-num" id="stats-total-screened">54</span>
+                                <span class="dash-lbl">Stocks Screened</span>
+                            </div>
+                            <div class="dash-card positive-bg">
+                                <span class="dash-num text-positive" id="stats-positive">9</span>
+                                <span class="dash-lbl">Positive Catalysts</span>
+                            </div>
+                            <div class="dash-card negative-bg">
+                                <span class="dash-num text-negative" id="stats-negative">2</span>
+                                <span class="dash-lbl">Negative Catalysts</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Decision Matrix -->
+                    <section class="report-section">
+                        <h3 class="section-title">SECTION 2 — QUICK DECISION MATRIX</h3>
+                        <div class="table-container">
+                            <table class="research-table" id="decision-matrix-table">
+                                <thead>
+                                    <tr>
+                                        <th>STOCK SYMBOL</th>
+                                        <th>ACTION</th>
+                                        <th>ENTRY RANGE</th>
+                                        <th>TARGET PRICE</th>
+                                        <th>STOP LOSS</th>
+                                        <th>CONVICTION</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Loaded dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Positive Catalysts Deep-dives -->
+                    <section class="report-section">
+                        <h3 class="section-title">SECTION 3 — POSITIVE CATALYST DEEP-DIVES</h3>
+                        <div id="positive-catalysts-container">
+                            <!-- Loaded dynamically -->
+                        </div>
+                    </section>
+
+                    <!-- Negative Catalysts Deep-dives -->
+                    <section class="report-section">
+                        <h3 class="section-title">SECTION 4 — NEGATIVE CATALYST RISK ASSESSMENT</h3>
+                        <div id="negative-catalysts-container">
+                            <!-- Loaded dynamically -->
+                        </div>
+                    </section>
+
+                    <!-- Complete Screened Watchlist -->
+                    <section class="report-section">
+                        <h3 class="section-title">SECTION 5 — COMPLETE SCREENED WATCHLIST</h3>
+                        <div class="table-container">
+                            <table class="research-table" id="screened-watchlist-table">
+                                <thead>
+                                    <tr>
+                                        <th>SYMBOL</th>
+                                        <th>NAME</th>
+                                        <th>CMP (₹)</th>
+                                        <th>% PRICE CHANGE</th>
+                                        <th>VOLUME</th>
+                                        <th>% VOLUME CHANGE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Loaded dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Footer Disclaimer -->
+                    <footer class="report-footer">
+                        <p class="sebi-disclaimer">Disclaimer: This is not financial advice. I am not a SEBI-registered research analyst or investment advisor. Please consult a qualified financial advisor before making any investment decisions.</p>
+                    </footer>
+                </div>
+            </div>
+
+            <!-- Intelligence Knowledgebase View -->
+            <div class="report-container-wrapper hidden" id="knowledgebase-view-wrapper">
+                <div class="report-viewer">
+                    <section class="report-section">
+                        <div class="table-container">
+                            <table class="research-table" id="knowledgebase-data-table">
+                                <thead>
+                                    <tr>
+                                        <th>STOCK SYMBOL</th>
+                                        <th>RECOMMENDATION DATE</th>
+                                        <th>ACTION</th>
+                                        <th>ENTRY RANGE</th>
+                                        <th>TARGET PRICE</th>
+                                        <th>STOP LOSS</th>
+                                        <th>PRICE ON RECOMMENDATION DATE</th>
+                                        <th>CMP</th>
+                                        <th>CATALYST KEY NOTE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Loaded dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
